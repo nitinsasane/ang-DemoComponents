@@ -3,7 +3,37 @@
     {{title()}}
 </h2>
 <hr/>
+<img [src]="logoUrl" [alt]="title()" style="width: 200px; height: 200px;"/>
 
 <p>
-    <strong> Name: </strong> {{Name}}
+    <strong> Name: </strong> {{name}}
 </p>
+
+<hr />
+
+<p>
+    <h2> {{counter}} </h2>
+    <button (click)="incrementCounter()">Increment</button>
+    <button (click)="decrementCounter()">Decrement</button>
+
+    <hr/>
+
+    <h2> Events </h2>
+    <button (click)="showUser('Nitin Sasane')">Nitin</button>
+    <button (click)="showUser('Sasane')">Sasane</button>
+
+    <p>
+        <button (click)="showCoordinates($event)">
+            Coordinates button
+        </button>
+    
+
+    <hr/>
+
+    <input type="text" (keyup)="updaeText($event)" placeholder="Enter text" />
+    <p> {{text}} </p>
+
+    <h2> two way binding</h2>
+    <input type="text" [(ngModel)]="userName" placeholder="Enter your name" />
+    <p> {{userName}} </p>
+<hr/>

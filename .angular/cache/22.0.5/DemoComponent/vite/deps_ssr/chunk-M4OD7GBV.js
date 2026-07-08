@@ -4,15 +4,20 @@ import {
   ROUTES,
   Router,
   loadChildren
-} from "./chunk-2UW3W4U7.js";
+} from "./chunk-DGGJAKUC.js";
 import {
-  APP_BASE_HREF,
   BrowserDomAdapter,
   BrowserModule,
   EVENT_MANAGER_PLUGINS,
   EventManagerPlugin,
   HTTP_FETCH_MAX_RESPONSE_SIZE,
-  HTTP_ROOT_INTERCEPTOR_FNS,
+  HTTP_ROOT_INTERCEPTOR_FNS
+} from "./chunk-F4O4NIGN.js";
+import {
+  index
+} from "./chunk-7VO7PY3Q.js";
+import {
+  APP_BASE_HREF,
   NullViewportScroller,
   PLATFORM_SERVER_ID,
   PlatformLocation,
@@ -20,7 +25,7 @@ import {
   XhrFactory,
   getDOM,
   setRootDomAdapter
-} from "./chunk-GZMO3Z6R.js";
+} from "./chunk-IOXMCC6A.js";
 import {
   APP_ID,
   ApplicationRef,
@@ -69,9 +74,6 @@ import {
   ɵɵdefineNgModule,
   ɵɵinject
 } from "./chunk-L7T6BQMD.js";
-import {
-  index
-} from "./chunk-7VO7PY3Q.js";
 import {
   __objRest,
   __spreadProps,
@@ -12658,4 +12660,4 @@ export {
   AngularAppEngine,
   createRequestHandler
 };
-//# sourceMappingURL=chunk-SINTOFOL.js.map
+//# sourceMappingURL=chunk-M4OD7GBV.js.map

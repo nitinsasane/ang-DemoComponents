@@ -1,5 +1,8 @@
 import { createRequire } from 'module';const require = createRequire(import.meta.url);
 import {
+  Title
+} from "./chunk-F4O4NIGN.js";
+import {
   HashLocationStrategy,
   LOCATION_INITIALIZED,
   Location,
@@ -9,9 +12,8 @@ import {
   PathLocationStrategy,
   PlatformLocation,
   PlatformNavigation,
-  Title,
   ViewportScroller
-} from "./chunk-GZMO3Z6R.js";
+} from "./chunk-IOXMCC6A.js";
 import {
   APP_BOOTSTRAP_LISTENER,
   ApplicationRef,
@@ -6104,4 +6106,4 @@ export {
   mapToResolve,
   VERSION
 };
-//# sourceMappingURL=chunk-2UW3W4U7.js.map
+//# sourceMappingURL=chunk-DGGJAKUC.js.map
